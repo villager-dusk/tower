@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": {
+      "item": "minecraft:cobblestone"
+    },
+    "Y": {
+      "item": "minecraft:stone"
+    }
+  },
+  "pattern": [
+    " X ",
+    " X ",
+    "XYX"
+  ],
+  "result": {
+    "item": "tower:stone_tower_spawn_egg",
+    "count": 1
+  }
+}

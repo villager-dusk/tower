@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": {
+      "item": "minecraft:diamond_block"
+    },
+    "Y": {
+      "item": "minecraft:beacon"
+    },
+    "Z": {
+      "item": "minecraft:gold_block"
+    }
+  },
+  "pattern": [
+    " X ",
+    " Z ",
+    "XYX"
+  ],
+  "result": {
+    "item": "tower:heal_tower_spawn_egg",
+    "count": 1
+  }
+}

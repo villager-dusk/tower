@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": {
+      "item": "minecraft:iron_block"
+    },
+    "Y": {
+      "item": "minecraft:iron_ingot"
+    },
+    "Z": {
+      "item": "minecraft:tnt"
+    }
+  },
+  "pattern": [
+    " X ",
+    " Z ",
+    "XYX"
+  ],
+  "result": {
+    "item": "tower:mortar_spawn_egg",
+    "count": 1
+  }
+}

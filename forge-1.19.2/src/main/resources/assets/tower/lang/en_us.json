@@ -1,0 +1,43 @@
+{
+  "entity.tower.stone_tower": "Stone Tower",
+  "entity.tower.wooden_tower": "Wooden Tower",
+  "entity.tower.iron_tower": "Iron Tower",
+  "entity.tower.gold_tower": "Gold Tower",
+  "entity.tower.diamond_tower": "Diamond Tower",
+  "entity.tower.netherite_tower": "Netherite Tower",
+  "entity.tower.copper_tower": "Copper Tower",
+  "entity.tower.fire_tower": "Fire Tower",
+  "entity.tower.heal_tower": "Heal Tower",
+  "entity.tower.dirt_tower": "Dirt Tower",
+  "entity.tower.mortar": "Mortar",
+  "entity.tower.boomerang_tower": "Boomerang Tower",
+  "entity.tower.vulcan_tower": "Vulcan Tower",
+
+  "entity.tower.stone_arrow": "Stone Arrow",
+  "entity.tower.gold_arrow": "Gold Arrow",
+  "entity.tower.diamond_arrow": "Iron Arrow",
+  "entity.tower.netherite_arrow": "Netherite Arrow",
+  "entity.tower.copper_arrow": "Copper Arrow",
+  "entity.tower.dirt_arrow": "Dirt Arrow",
+  "entity.tower.mortar_bomb": "Mortar Bomb",
+  "entity.tower.vulcan_ammo": "Vulcan",
+  "entity.tower.boomerang_entity": "Boomerang",
+
+  "item.tower.wooden_tower_spawn_egg": "Wooden Tower Spawn Egg",
+  "item.tower.stone_tower_spawn_egg": "Stone Tower Spawn Egg",
+  "item.tower.iron_tower_spawn_egg": "Iron Tower Spawn Egg",
+  "item.tower.gold_tower_spawn_egg": "Gold Tower Spawn Egg",
+  "item.tower.diamond_tower_spawn_egg": "Diamond Tower Spawn Egg",
+  "item.tower.netherite_tower_spawn_egg": "Netherite Tower Spawn Egg",
+  "item.tower.copper_tower_spawn_egg": "Copper Tower Spawn Egg",
+  "item.tower.fire_tower_spawn_egg": "Fire Tower Spawn Egg",
+  "item.tower.heal_tower_spawn_egg": "Heal Tower Spawn Egg",
+  "item.tower.dirt_tower_spawn_egg": "Dirt Tower Spawn Egg",
+  "item.tower.mortar_spawn_egg": "Mortar Spawn Egg",
+  "item.tower.boomerang_tower_spawn_egg": "Boomerang Tower Egg",
+  "item.tower.vulcan_tower_spawn_egg": "Vulcan Tower Spawn Egg",
+
+  "itemGroup.tab_tower": "Tower",
+
+  "message.tower.update_to_netherite": "§eUpdate to Netherite Tower Successfully!"
+}

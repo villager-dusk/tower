@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "X": {
+      "item": "minecraft:redstone"
+    },
+    "Y": {
+      "item": "minecraft:redstone_block"
+    },
+    "Z": {
+      "item": "minecraft:iron_block"
+    }
+  },
+  "pattern": [
+    " X ",
+    " Z ",
+    "XYX"
+  ],
+  "result": {
+    "item": "tower:boomerang_tower_spawn_egg",
+    "count": 1
+  }
+}

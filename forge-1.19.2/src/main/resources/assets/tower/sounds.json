@@ -1,0 +1,14 @@
+{
+    "mortar_fire": {
+        "subtitle": "subtitles.mortar_fire",
+        "sounds": [
+            { "name": "minecraft:entity.generic.explode", "type": "event" }
+        ]
+    },
+    "vulcan": {
+        "subtitle": "subtitles.vulcan",
+        "sounds": [
+            { "name": "minecraft:entity.firework_rocket.launch", "type": "event" }
+        ]
+    }
+}

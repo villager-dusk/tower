@@ -1,0 +1,24 @@
+{
+  "entity.tower.stone_tower": "石塔",
+  "entity.tower.wooden_tower": "木塔",
+  "entity.tower.iron_tower": "铁塔",
+  "entity.tower.gold_tower": "金塔",
+  "entity.tower.diamond_tower": "钻石塔",
+  "entity.tower.netherite_tower": "下界合金塔",
+
+  "entity.tower.stone_arrow": "石",
+  "entity.tower.gold_arrow": "金",
+  "entity.tower.diamond_arrow": "铁",
+  "entity.tower.netherite_arrow": "下界合金",
+
+  "item.tower.wooden_tower_spawn_egg": "木塔刷怪蛋",
+  "item.tower.stone_tower_spawn_egg": "石塔刷怪蛋",
+  "item.tower.iron_tower_spawn_egg": "铁塔刷怪蛋",
+  "item.tower.gold_tower_spawn_egg": "金塔刷怪蛋",
+  "item.tower.diamond_tower_spawn_egg": "钻石塔刷怪蛋",
+  "item.tower.netherite_tower_spawn_egg": "下界合金塔刷怪蛋",
+
+  "creativetab.tower_tab": "塔",
+
+  "message.tower.update_to_netherite": "§e成功升级为下界合金塔！"
+}

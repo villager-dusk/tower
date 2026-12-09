@@ -1,0 +1,44 @@
+{
+  "entity.tower.stone_tower": "石塔",
+  "entity.tower.wooden_tower": "木塔",
+  "entity.tower.iron_tower": "铁塔",
+  "entity.tower.gold_tower": "金塔",
+  "entity.tower.diamond_tower": "钻石塔",
+  "entity.tower.netherite_tower": "下界合金塔",
+  "entity.tower.copper_tower": "铜塔",
+  "entity.tower.fire_tower": "火焰塔",
+  "entity.tower.heal_tower": "治愈塔",
+  "entity.tower.dirt_tower": "泥土塔",
+  "entity.tower.mortar": "迫击炮",
+  "entity.tower.boomerang_tower": "回旋镖塔",
+  "entity.tower.vulcan_tower": "火箭塔",
+
+  "entity.tower.stone_arrow": "石",
+  "entity.tower.gold_arrow": "金",
+  "entity.tower.diamond_arrow": "铁",
+  "entity.tower.netherite_arrow": "下界合金",
+  "entity.tower.copper_arrow": "铜",
+  "entity.tower.dirt_arrow": "土块",
+  "entity.tower.mortar_bomb": "迫击炮炸弹",
+  "entity.tower.vulcan_ammo": "火箭",
+  "entity.tower.boomerang_entity": "回旋镖",
+
+  "item.tower.wooden_tower_spawn_egg": "木塔刷怪蛋",
+  "item.tower.stone_tower_spawn_egg": "石塔刷怪蛋",
+  "item.tower.iron_tower_spawn_egg": "铁塔刷怪蛋",
+  "item.tower.gold_tower_spawn_egg": "金塔刷怪蛋",
+  "item.tower.diamond_tower_spawn_egg": "钻石塔刷怪蛋",
+  "item.tower.netherite_tower_spawn_egg": "下界合金塔刷怪蛋",
+  "item.tower.copper_tower_spawn_egg": "铜塔刷怪蛋",
+  "item.tower.fire_tower_spawn_egg": "火焰塔刷怪蛋",
+  "item.tower.heal_tower_spawn_egg": "治愈塔刷怪蛋",
+  "item.tower.dirt_tower_spawn_egg": "泥土塔刷怪蛋",
+  "item.tower.mortar_spawn_egg": "迫击炮刷怪蛋",
+  "item.tower.boomerang_tower_spawn_egg": "回旋镖塔刷怪蛋",
+  "item.tower.vulcan_tower_spawn_egg": "火箭塔刷怪蛋",
+
+
+  "itemGroup.tab_tower": "塔",
+
+  "message.tower.update_to_netherite": "§e成功升级为下界合金塔！"
+}
